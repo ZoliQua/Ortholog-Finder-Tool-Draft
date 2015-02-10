@@ -1,0 +1,41 @@
+<table align="center" border="1" cellpadding="7" cellspacing="0" width="920">
+<tr style="vertical-align: top;">
+	<td>#</td>
+	<td><div class=btext>Type</div></td>
+	<td><div class=btext>Number</div></td>
+</tr>
+<tr style="vertical-align: top;">
+	<td>1</td>
+	<td>Haploid gene strains – smaller cells</td>
+	<td><b>196</b></td>
+</tr>
+<tr style="vertical-align: top;">
+	<td>2</td>
+	<td>Haploid gene strains – larger cells</td>
+	<td><b>202</b></td>
+</tr>
+<tr style="vertical-align: top;">
+	<td>3</td>
+	<td>Diploid gene strains – smaller cells</td>
+	<td><b>25</b></td>
+</tr>
+<tr style="vertical-align: top;">
+	<td>4</td>
+	<td>Diploid gene strains – larger cells</td>
+	<td><b>28</b></td>
+</tr>
+<tr style="vertical-align: top;">
+	<td>5</td>
+	<td>SUM</td>
+	<td><b>451</b></td>
+</tr>
+</table>
+
+http://en.wikipedia.org/wiki/Arabidopsis_thaliana
+http://upload.wikimedia.org/wikipedia/commons/6/6f/Arabidopsis_thaliana.jpg
+http://en.wikipedia.org/wiki/Saccharomyces_cerevisiae
+http://en.wikipedia.org/wiki/File:S_cerevisiae_under_DIC_microscopy.jpg
+http://en.wikipedia.org/wiki/Schizosaccharomyces_pombe
+http://en.wikipedia.org/wiki/File:Fission_yeast.jpg
+http://en.wikipedia.org/wiki/Human
+http://en.wikipedia.org/wiki/File:Uomo_Vitruviano.jpg

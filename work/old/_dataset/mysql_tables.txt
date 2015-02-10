@@ -1,0 +1,96 @@
+#lista_sc
+CREATE TABLE `lista_sc` (
+  `id` INT(4) NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  `entrez` VARCHAR(8) DEFAULT NULL,
+  `uniprot` TEXT DEFAULT NULL,
+  `sgd` TEXT DEFAULT NULL,
+  `regular` VARCHAR(15) DEFAULT NULL,
+  `bc1` INT(4) DEFAULT NULL,
+  `bc2` VARCHAR(10) DEFAULT NULL,
+  `cc1` INT(4) DEFAULT NULL,
+  `cc2` VARCHAR(10) DEFAULT NULL,
+  `conn` INT(4) DEFAULT NULL,
+  `moretto` TEXT DEFAULT NULL,
+  `jorgensen1` TEXT DEFAULT NULL,
+  `jorgensen2` TEXT DEFAULT NULL,
+  `type` VARCHAR(10) DEFAULT NULL);
+
+#lista_sp
+CREATE TABLE `lista_sp` (
+  `id` INT(4) NOT NULL AUTO_INCREMENT,
+  `sgd` VARCHAR(7) DEFAULT NULL,
+  `orf` TEXT DEFAULT NULL,
+  `regular` VARCHAR(15) DEFAULT NULL,
+  `uniprot` TEXT DEFAULT NULL,
+  `entrez` TEXT DEFAULT NULL,
+  PRIMARY KEY (`id`));
+
+#lista_hs
+CREATE TABLE `lista_hs` (
+  `id` INT(4) NOT NULL AUTO_INCREMENT,
+  `orf` TEXT DEFAULT NULL,
+  `regular` VARCHAR(15) DEFAULT NULL,
+  `entrez` TEXT DEFAULT NULL,
+  `uniprot` TEXT DEFAULT NULL,
+  PRIMARY KEY (`id`));
+
+#lista_dm
+CREATE TABLE `lista_dm` (
+  `id` INT(4) NOT NULL AUTO_INCREMENT,
+  `flybase` VARCHAR(12) DEFAULT NULL,
+  `uniprot` TEXT DEFAULT NULL,
+  `orf` TEXT DEFAULT NULL,
+  `regular` VARCHAR(15) DEFAULT NULL,
+  `ensg` VARCHAR(15) DEFAULT NULL,
+  `regular_human` VARCHAR(15) DEFAULT NULL,
+  `annotation` VARCHAR(15) DEFAULT NULL,
+  PRIMARY KEY (`id`));
+
+#names_at
+CREATE TABLE `names_at` (
+  `id` INT(4) NOT NULL AUTO_INCREMENT,
+  `uniprot` VARCHAR(10) DEFAULT NULL,
+  `tair` VARCHAR(15) DEFAULT NULL,
+  `regular` VARCHAR(15) DEFAULT NULL,
+  PRIMARY KEY (`id`));
+
+#names_dm
+CREATE TABLE `names_dm` (
+  `id` INT(4) NOT NULL AUTO_INCREMENT,
+  `uniprot` VARCHAR(10) DEFAULT NULL,
+  `flybase` VARCHAR(15) DEFAULT NULL,
+  `regular` VARCHAR(15) DEFAULT NULL,
+  PRIMARY KEY (`id`));
+
+#ortholog_databases
+CREATE TABLE `ortholog_databases` (
+  `id` INT(4) NOT NULL AUTO_INCREMENT,
+  `uniprot1` VARCHAR(7) DEFAULT NULL,
+  `species` VARCHAR(15) DEFAULT NULL,
+  `uniprot2` VARCHAR(7) DEFAULT NULL,
+  `homologene` TEXT DEFAULT NULL,
+  `orthomcl` TEXT DEFAULT NULL,
+  `inparanoid` TEXT DEFAULT NULL,
+  PRIMARY KEY (`id`));
+
+#sizemut_flybase
+CREATE TABLE `sizemut_flybase` (
+  `id` INT(4) NOT NULL AUTO_INCREMENT,
+  `uniprot` TEXT DEFAULT NULL,
+  `regular` TEXT DEFAULT NULL,
+  `type` TEXT DEFAULT NULL,
+  PRIMARY KEY (`id`));
+
+#sizemut_hayles
+CREATE TABLE `sizemut_hayles` (
+  `id` INT(4) NOT NULL AUTO_INCREMENT,
+  `uniprot` TEXT DEFAULT NULL,
+  `orf` TEXT DEFAULT NULL,
+  PRIMARY KEY (`id`));
+
+#sizemut_flybase
+CREATE TABLE `sizemut_flybase` (
+  `id` INT(4) NOT NULL AUTO_INCREMENT,
+  `uniprot` TEXT DEFAULT NULL,
+  `ensg` TEXT DEFAULT NULL,
+  PRIMARY KEY (`id`));
