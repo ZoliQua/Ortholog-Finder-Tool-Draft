@@ -1,0 +1,2 @@
+EVENT;DATETIME;COUNTRY;IP_ADDR;USER_AGENT;BROWSER_NAME;BROWSER_VERSION;PLATFORM;MORE_NFO1;MORE_NFO2;FILE
+AUTHENTICATION;"2015-04-13 08:47:18 Europe/Rome";;::1;"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.82 Safari/537.36";"Google Chrome";42.0.2311.82;mac;authenticate;--;/Users/Zoli/Sites/research/prj_homologue_web/_includes/mysql.php
