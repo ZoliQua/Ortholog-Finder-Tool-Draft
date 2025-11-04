@@ -1,0 +1,14 @@
+{
+    "name": "zoli/orthologfindertool",
+    "description": "Ortholog Finder Tool",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Zoltán Dul",
+            "email": "zoltan.dul@gmail.com"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^10"
+    }
+}

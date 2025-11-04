@@ -17,7 +17,8 @@ class MyLogPHP extends ip2country{
 	const DEFAULT_TAG = '--';
 		
 	// CONSTRUCTOR
-	function MyLogPHP($separator = ';', $conf) {
+	function __construct($conf, $separator = ';') {
+		parent::__construct($conf);
 		$mylog = '_log/sitelog_'.date("Ym").'.csv';
 		$this->LOGFILENAME = $mylog;
 		$this->SEPARATOR = $separator;
@@ -33,10 +34,6 @@ class MyLogPHP extends ip2country{
 			'MORE_NFO1' . $this->SEPARATOR .
 			'MORE_NFO2' . $this->SEPARATOR .
 			'FILE';
-		$this->mysql_host = $conf['host'];
-		$this->db_name = $conf['data'];
-		$this->db_user = $conf['user'];
-		$this->db_pass = $conf['pass'];
 	}
 
 	function getBrowser() { 
@@ -84,6 +81,7 @@ class MyLogPHP extends ip2country{
 	    } 
 	    
 	    // finally get the correct version number
+	    if (!isset($ub)) $ub = 'Unknown';
 	    $known = array('Version', $ub, 'other');
 	    $pattern = '#(?<browser>' . join('|', $known) .
 	    ')[/ ]+(?<version>[0-9.|a-zA-Z.]*)#';
@@ -100,7 +98,7 @@ class MyLogPHP extends ip2country{
 	            $version= $matches['version'][0];
 	        }
 	        else {
-	            $version= $matches['version'][1];
+	            $version= $matches['version'][1] ?? $matches['version'][0] ?? '?';
 	        }
 	    }
 	    else {
@@ -163,6 +161,6 @@ class MyLogPHP extends ip2country{
 	
 }
 
-$log = new MyLogPHP(';', $config);
+$log = new MyLogPHP($config, ';');
 
 ?>

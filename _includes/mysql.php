@@ -33,10 +33,11 @@ header('Content-Type: text/html; charset=UTF-8');
 
 $config['host'] = 'localhost'; //host name
 $config['user'] = 'root'; //database username
-$config['pass'] = 'zolis'; //database password
+$config['pass'] = ''; //database password
 $config['data'] = 'ortholog'; //selected database name
+$config['socket'] = '/tmp/mysql.sock'; //socket path
 
-$mysqli = new mysqli($config['host'], $config['user'], $config['pass'], $config['data']);
+$mysqli = new mysqli($config['host'], $config['user'], $config['pass'], $config['data'], 3306, $config['socket']);
 
 if ($mysqli->connect_errno) {
     printf("Nem tudok az adatbázishoz kapcsolódni ::  %s\n", $mysqli->connect_error);

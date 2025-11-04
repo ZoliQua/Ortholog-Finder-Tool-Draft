@@ -57,7 +57,7 @@ class ip2country {
 	public $country_name='';
 	public $con=false;
 
-	function ip2country($conf)
+	function __construct($conf)
 	{
 		$this->mysql_host = $conf['host'];
 		$this->db_name = $conf['data'];
@@ -113,9 +113,9 @@ class ip2country {
 
 		$row=mysqli_fetch_assoc($r);
 		$this->close();
-		$this->country_name = $row['country_name'];
-		$this->country_code = $row['country_code'];
-		return $row['country_code'];
+		$this->country_name = $row['country_name'] ?? '';
+		$this->country_code = $row['country_code'] ?? '';
+		return $this->country_code;
 	}
 
 	public function get_country_name($ip_addr='')
@@ -135,8 +135,13 @@ class ip2country {
 
 	public function mysql_con()
 	{
-		$this->con = @mysqli_connect($this->mysql_host,$this->db_user,$this->db_pass);
-		
+		try {
+			$this->con = mysqli_connect($this->mysql_host,$this->db_user,$this->db_pass, '', 0, '/tmp/mysql.sock');
+		} catch (\Exception $e) {
+			$this->con = false;
+			return false;
+		}
+
 		if(!$this->con)
 		return false;
 
@@ -162,7 +167,7 @@ class ip2country {
 
 	public function close()
 	{
-		@mysql_close($this->con);
+		@mysqli_close($this->con);
 		$this->con=false;
 	}
 }

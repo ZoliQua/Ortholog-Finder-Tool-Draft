@@ -1,0 +1,4 @@
+/vendor/
+composer.phar
+/_log/
+.phpunit.result.cache
