@@ -1,3 +1,0 @@
-EVENT;DATETIME;COUNTRY;IP_ADDR;USER_AGENT;BROWSER_NAME;BROWSER_VERSION;PLATFORM;MORE_NFO1;MORE_NFO2;FILE
-AUTHENTICATION;"2015-09-03 15:32:47 Europe/Budapest";;::1;"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.78 Safari/537.36";"Google Chrome";45.0.2454.78;mac;authenticate;--;/Users/Zoli/Sites/research/prj_homologue_web/_includes/mysql.php
-"PAGE VISIT";"2015-09-03 15:33:26 Europe/Budapest";;::1;"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.78 Safari/537.36";"Google Chrome";45.0.2454.78;mac;"new visit on page QUERY (1)";--;/Users/Zoli/Sites/research/prj_homologue_web/main.php
